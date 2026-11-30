@@ -27,7 +27,7 @@ spec:
           app:
             image:
               repository: ghcr.io/aldinokemal/go-whatsapp-web-multidevice
-              tag: v9.9.0
+              tag: v9.10.0
             command:
               - /app/whatsapp
             args:
@@ -38,6 +38,7 @@ spec:
               MCP_OAUTH_ENABLED: "true"
               MCP_OAUTH_ISSUER_URL: "https://wa.${SECRET_DOMAIN}"
               TZ: ${TIMEZONE}
+              WHATSAPP_FULL_HISTORY_SYNC: "true"
             envFrom:
               - secretRef:
                   name: wa-secret

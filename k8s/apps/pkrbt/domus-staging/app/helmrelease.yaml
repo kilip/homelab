@@ -49,7 +49,7 @@ spec:
     image:
       repository: paroki/domus
       tag: "staging" # {"$imagepolicy": "apps:domus-staging:tag"}
-      digest: "sha256:62bbae7fc74088edb25be91305259fec137b5cccc48e23a663048834d5f2604f" # {"$imagepolicy": "apps:domus-staging:digest"}
+      digest: "sha256:a7418e247a247d576c5fbf4b9a96fb9520d0cbab0ca84afd0e1b0890cdee6e10" # {"$imagepolicy": "apps:domus-staging:digest"}
       pullPolicy: Always
     config:
       autoMigrate: true

@@ -34,6 +34,8 @@ spec:
               aws --endpoint-url http://rustfs-svc.apps.svc.cluster.local:9000 s3 mb s3://omed-nightly || true
               echo "Creating bucket omed-nightly-ws-default..."
               aws --endpoint-url http://rustfs-svc.apps.svc.cluster.local:9000 s3 mb s3://omed-nightly-ws-default || true
+              echo "Creating bucket domus-staging..."
+              aws --endpoint-url http://rustfs-svc.apps.svc.cluster.local:9000 s3 mb s3://domus-staging || true
               echo "Verifying buckets:"
               aws --endpoint-url http://rustfs-svc.apps.svc.cluster.local:9000 s3 ls
               echo "RustFS initial buckets verified successfully!"

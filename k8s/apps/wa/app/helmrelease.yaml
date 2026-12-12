@@ -27,7 +27,7 @@ spec:
           app:
             image:
               repository: ghcr.io/aldinokemal/go-whatsapp-web-multidevice
-              tag: v9.10.0
+              tag: v9.12.3
             command:
               - /app/whatsapp
             args:

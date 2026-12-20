@@ -27,7 +27,7 @@ spec:
           app:
             image:
               repository: ghcr.io/home-operations/home-assistant
-              tag: 2026.10.4@sha256:81271a8bbe2a6019659e9d5cde98b884dd0d67fad6819bb4ab177dceb0c1c5e1
+              tag: 2026.12.3@sha256:d91ed8a341c85eb2ba9a3df305ebb8d3e906664107a37642d5c987b4f8a126a5
             env:
               TZ: ${TIMEZONE}
             envFrom:

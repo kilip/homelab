@@ -27,7 +27,7 @@ spec:
           app:
             image:
               repository: ghcr.io/homeassistant-ai/ha-mcp
-              tag: 9.0.0@sha256:0298113732140c9d725171dc3f1dc5b6a53b03815482536ee2236e17e8cd1bdd
+              tag: 10.1.0@sha256:200115289372e6d5de4977e61c93a13a8d05ea8ab622fcc84cd7698269b3ef91
             command: ["ha-mcp-web"]
             env:
               FASTMCP_CHECK_FOR_UPDATES: "off"
